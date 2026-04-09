@@ -1,4 +1,4 @@
-# @thiago-ss/pi-agent-config
+# @thiago__ss/pi-agent-config
 
 This package contains Thiago's shareable Pi agent configuration.
 
@@ -7,7 +7,7 @@ This package contains Thiago's shareable Pi agent configuration.
 ### Option 1: close clone via npx
 
 ```bash
-npx @thiago-ss/pi-agent-config
+npx @thiago__ss/pi-agent-config
 ```
 
 This copies exported resources into `~/.pi/agent` (or `PI_AGENT_DIR`) and merges shareable settings from `settings.partial.json`.
@@ -15,7 +15,7 @@ This copies exported resources into `~/.pi/agent` (or `PI_AGENT_DIR`) and merges
 ### Option 2: native Pi package install
 
 ```bash
-pi install npm:@thiago-ss/pi-agent-config
+pi install npm:@thiago__ss/pi-agent-config
 ```
 
 This loads packaged Pi resources directly, but it does not merge root files like `AGENTS.md` for you.

@@ -1,5 +1,5 @@
 {
-  "packageName": "@thiago-ss/pi-agent-config",
+  "packageName": "@thiago__ss/pi-agent-config",
   "binaryName": "pi-agent-config",
   "sourceDir": "/Users/thiago/.pi/agent",
   "outputDir": "/Users/thiago/.pi/agent/exports/pi-agent-config",
