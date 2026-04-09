@@ -1,6 +1,6 @@
 {
-  "packageName": "thiago-pi-config",
-  "binaryName": "thiago-pi-config",
+  "packageName": "@thiago-ss/pi-agent-config",
+  "binaryName": "pi-agent-config",
   "sourceDir": "/Users/thiago/.pi/agent",
   "outputDir": "/Users/thiago/.pi/agent/exports/pi-agent-config",
   "exportedAt": "2026-04-09T15:02:43.492Z",
@@ -40,6 +40,14 @@
     {
       "path": ".gitignore",
       "kind": "generated"
+    },
+    {
+      "path": "LICENSE",
+      "kind": "added"
+    },
+    {
+      "path": ".github/workflows/publish.yml",
+      "kind": "added"
     }
   ],
   "excluded": [
