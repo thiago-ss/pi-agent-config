@@ -1,0 +1,142 @@
+{
+  "packageName": "thiago-pi-config",
+  "binaryName": "thiago-pi-config",
+  "sourceDir": "/Users/thiago/.pi/agent",
+  "outputDir": "/Users/thiago/.pi/agent/exports/pi-agent-config",
+  "exportedAt": "2026-04-09T15:02:43.492Z",
+  "included": [
+    {
+      "path": "AGENTS.md",
+      "kind": "copied"
+    },
+    {
+      "path": "extensions/rtk-rewrite.ts",
+      "kind": "copied"
+    },
+    {
+      "path": "extensions/vercel-shadcn-chrome.ts",
+      "kind": "copied"
+    },
+    {
+      "path": "themes/vercel-shadcn-noir.json",
+      "kind": "copied"
+    },
+    {
+      "path": "settings.partial.json",
+      "kind": "generated"
+    },
+    {
+      "path": "package.json",
+      "kind": "generated"
+    },
+    {
+      "path": "bin/install.mjs",
+      "kind": "generated"
+    },
+    {
+      "path": "README.md",
+      "kind": "generated"
+    },
+    {
+      "path": ".gitignore",
+      "kind": "generated"
+    }
+  ],
+  "excluded": [
+    {
+      "path": "auth.json",
+      "reason": "sensitive-or-local-state"
+    },
+    {
+      "path": "sessions",
+      "reason": "sensitive-or-local-state"
+    },
+    {
+      "path": "bin",
+      "reason": "sensitive-or-local-state"
+    },
+    {
+      "path": "skills/api-and-interface-design",
+      "reason": "external-symlink"
+    },
+    {
+      "path": "skills/browser-testing-with-devtools",
+      "reason": "external-symlink"
+    },
+    {
+      "path": "skills/ci-cd-and-automation",
+      "reason": "external-symlink"
+    },
+    {
+      "path": "skills/code-review-and-quality",
+      "reason": "external-symlink"
+    },
+    {
+      "path": "skills/code-simplification",
+      "reason": "external-symlink"
+    },
+    {
+      "path": "skills/context-engineering",
+      "reason": "external-symlink"
+    },
+    {
+      "path": "skills/debugging-and-error-recovery",
+      "reason": "external-symlink"
+    },
+    {
+      "path": "skills/deprecation-and-migration",
+      "reason": "external-symlink"
+    },
+    {
+      "path": "skills/documentation-and-adrs",
+      "reason": "external-symlink"
+    },
+    {
+      "path": "skills/frontend-ui-engineering",
+      "reason": "external-symlink"
+    },
+    {
+      "path": "skills/git-workflow-and-versioning",
+      "reason": "external-symlink"
+    },
+    {
+      "path": "skills/idea-refine",
+      "reason": "external-symlink"
+    },
+    {
+      "path": "skills/incremental-implementation",
+      "reason": "external-symlink"
+    },
+    {
+      "path": "skills/performance-optimization",
+      "reason": "external-symlink"
+    },
+    {
+      "path": "skills/planning-and-task-breakdown",
+      "reason": "external-symlink"
+    },
+    {
+      "path": "skills/security-and-hardening",
+      "reason": "external-symlink"
+    },
+    {
+      "path": "skills/shipping-and-launch",
+      "reason": "external-symlink"
+    },
+    {
+      "path": "skills/spec-driven-development",
+      "reason": "external-symlink"
+    },
+    {
+      "path": "skills/test-driven-development",
+      "reason": "external-symlink"
+    },
+    {
+      "path": "skills/using-agent-skills",
+      "reason": "external-symlink"
+    }
+  ],
+  "warnings": [
+    "Skipped empty export directory: skills"
+  ]
+}

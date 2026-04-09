@@ -1,0 +1,48 @@
+{
+  "name": "@thiago-ss/pi-agent-config",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Thiago's shareable Pi agent configuration",
+  "license": "MIT",
+  "author": "Thiago Santos",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thiago-ss/pi-agent-config.git"
+  },
+  "homepage": "https://github.com/thiago-ss/pi-agent-config#readme",
+  "bugs": {
+    "url": "https://github.com/thiago-ss/pi-agent-config/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi",
+    "coding-agent",
+    "extensions",
+    "themes"
+  ],
+  "files": [
+    "AGENTS.md",
+    "README.md",
+    "LICENSE",
+    "bin",
+    "extensions",
+    "themes",
+    "settings.partial.json",
+    "export-manifest.json"
+  ],
+  "bin": {
+    "pi-agent-config": "./bin/install.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions"
+    ],
+    "themes": [
+      "./themes"
+    ]
+  }
+}
